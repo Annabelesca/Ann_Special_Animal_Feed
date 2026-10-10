@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
   <ThingDef ParentName="OrganicProductBase">
-    <defName>SAF_FatteningFeed</defName>
-    <label>fattening feed</label>
+    <defName>SAF_FatteningKibble</defName>
+    <label>fattening kibble</label>
     <description>A nutrient-rich ration that helps animals put on weight. Fed animals yield more meat when butchered, but move more slowly for a while. Humans can eat it, but they really, really don't like it.</description>
     <thingCategories>
       <li>Foods</li>
     </thingCategories>
     <graphicData>
-      <texPath>Things/Item/FatteningFeed</texPath>
+      <texPath>Things/Item/FatteningKibble</texPath>
     </graphicData>
     <socialPropernessMatters>true</socialPropernessMatters>
     <statBases>
