@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>Annabelesca.SpecialAnimalFeed</packageId>
+  <name>Special Animal Feed</name>
+  <author>Annabelesca</author>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <description>Adds special feeds for animals. Includes fattening feed, crafted at the butcher table.</description>
+</ModMetaData>
