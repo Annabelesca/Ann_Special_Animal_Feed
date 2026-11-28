@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RecipeDef Name="SAF_TrustingKibbleBase" Abstract="True">
+    <workSkill>Cooking</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <recipeUsers>
+      <li>TableButcher</li>
+    </recipeUsers>
+    <fixedIngredientFilter>
+      <categories>
+        <li>MeatRaw</li>
+        <li>AnimalProductRaw</li>
+      </categories>
+      <thingDefs>
+        <li>Hay</li>
+        <li>RawCorn</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <RecipeDef ParentName="SAF_TrustingKibbleBase">
+    <defName>SAF_MakeTrustingKibble</defName>
+    <label>make trusting kibble</label>
+    <description>Make 20 rations of trusting kibble.</description>
+    <jobString>Making trusting kibble.</jobString>
+    <workAmount>400</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Hay</li>
+          </thingDefs>
+        </filter>
+        <count>10</count>
+      </li>
+      <li>
+        <filter>
+          <categories>
+            <li>MeatRaw</li>
+            <li>AnimalProductRaw</li>
+          </categories>
+        </filter>
+        <count>3</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>RawCorn</li>
+          </thingDefs>
+        </filter>
+        <count>3</count>
+      </li>
+    </ingredients>
+    <products>
+      <SAF_TrustingKibble>20</SAF_TrustingKibble>
+    </products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="SAF_TrustingKibbleBase">
+    <defName>SAF_MakeTrustingKibbleBulk</defName>
+    <label>make trusting kibble (bulk)</label>
+    <description>Make 100 rations of trusting kibble in one go.</description>
+    <jobString>Making a bulk batch of trusting kibble.</jobString>
+    <workAmount>1600</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Hay</li>
+          </thingDefs>
+        </filter>
+        <count>50</count>
+      </li>
+      <li>
+        <filter>
+          <categories>
+            <li>MeatRaw</li>
+            <li>AnimalProductRaw</li>
+          </categories>
+        </filter>
+        <count>15</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>RawCorn</li>
+          </thingDefs>
+        </filter>
+        <count>15</count>
+      </li>
+    </ingredients>
+    <products>
+      <SAF_TrustingKibble>100</SAF_TrustingKibble>
+    </products>
+  </RecipeDef>
+</Defs>

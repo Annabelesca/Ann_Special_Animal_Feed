@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef>
+    <defName>SAF_Trusting</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <label>trusting</label>
+    <description>Has eaten trusting kibble. Is less wild and easier to tame for a short while.</description>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>60000~120000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statFactors>
+          <Wildness>0.5</Wildness>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+</Defs>
