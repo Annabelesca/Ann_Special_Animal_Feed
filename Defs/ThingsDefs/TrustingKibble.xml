@@ -3,7 +3,7 @@
   <ThingDef ParentName="OrganicProductBase">
     <defName>SAF_TrustingKibble</defName>
     <label>trusting kibble</label>
-    <description>A tasty ration that makes animals more willing to trust people. Animals that eat it are easier to tame for a while. Humans can eat it, but they really, really don't like it.</description>
+    <description>A tasty ration that makes animals more willing to trust people. Animals that eat it are easier to tame and to train for a while. Humans can eat it, but they really, really don't like it.</description>
     <thingCategories>
       <li>Foods</li>
     </thingCategories>
