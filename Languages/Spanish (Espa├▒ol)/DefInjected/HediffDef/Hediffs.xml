@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAF_Fattened.label>engordado</SAF_Fattened.label>
+  <SAF_Fattened.description>Ha comido pienso de engorde. Dará más carne, pero se mueve más despacio.</SAF_Fattened.description>
+  <SAF_Trusting.label>confiado</SAF_Trusting.label>
+  <SAF_Trusting.description>Ha comido pienso de confianza. Es menos salvaje y más fácil de domar y de entrenar durante un tiempo breve.</SAF_Trusting.description>
+  <SAF_Yield.label>productor bien alimentado</SAF_Yield.label>
+  <SAF_Yield.description>Ha comido pienso de producción. Produce leche, lana y huevos más rápido.</SAF_Yield.description>
+</LanguageData>

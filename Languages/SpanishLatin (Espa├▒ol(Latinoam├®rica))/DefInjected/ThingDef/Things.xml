@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAF_FatteningKibble.label>alimento de engorde</SAF_FatteningKibble.label>
+  <SAF_FatteningKibble.description>Una ración rica en nutrientes que ayuda a los animales a subir de peso. Los animales alimentados dan más carne al ser sacrificados, pero se mueven más lento durante un tiempo. Los humanos pueden comerlo, pero no les gusta para nada.</SAF_FatteningKibble.description>
+  <SAF_TrustingKibble.label>alimento de confianza</SAF_TrustingKibble.label>
+  <SAF_TrustingKibble.description>Una ración sabrosa que hace que los animales confíen más en las personas. Los animales que lo comen son más fáciles de domar y de entrenar durante un tiempo. Los humanos pueden comerlo, pero no les gusta para nada.</SAF_TrustingKibble.description>
+  <SAF_YieldKibble.label>alimento de producción</SAF_YieldKibble.label>
+  <SAF_YieldKibble.description>Una ración abundante que aumenta la producción del ganado. Los animales que lo comen producen leche, lana y huevos más rápido durante un tiempo. Los humanos pueden comerlo, pero no les gusta para nada.</SAF_YieldKibble.description>
+</LanguageData>

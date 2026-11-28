@@ -1,14 +1,18 @@
-# Special Animal Feed
+# Ann's Special Animal Feed
 
 A RimWorld mod (1.6 and 1.7) that adds special kibbles for animals, crafted at the butcher table from raw meat and plants (same ingredients as vanilla kibble, but about 50% more expensive).
 
 | Kibble | Effect (lasts 1-2 days after eating) |
 |---|---|
 | **Fattening Kibble** | More meat when butchered (x1.25), slower movement (x0.9). Also affects humans. |
-| **Trusting Kibble** | Halves the animal's wildness, which raises the taming chance. |
+| **Trusting Kibble** | Halves the animal's wildness, which raises the taming chance and also the training chance. |
 | **Yield Kibble** | Milk, wool and eggs are produced faster (x2 by default). Needs the compiled C# assembly. |
 
 Recipes come in two sizes: normal (20 rations) and bulk (100 rations).
+
+## Translations
+
+Included: English (default), Spanish (Spain) and Spanish (Latin America). Translations live in `Languages/` and only affect displayed text, so they are safe to add or update at any time. Contributions for other languages are welcome.
 
 ## Taming priority
 

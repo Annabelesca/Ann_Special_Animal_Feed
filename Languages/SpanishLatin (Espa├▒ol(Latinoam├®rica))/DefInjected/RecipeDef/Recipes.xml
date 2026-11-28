@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAF_MakeFatteningKibble.label>Fabricar alimento de engorde</SAF_MakeFatteningKibble.label>
+  <SAF_MakeFatteningKibble.description>Fabrica 20 raciones de alimento de engorde combinando carne cruda y plantas.</SAF_MakeFatteningKibble.description>
+  <SAF_MakeFatteningKibble.jobString>Fabricando alimento de engorde.</SAF_MakeFatteningKibble.jobString>
+  <SAF_MakeFatteningKibbleBulk.label>Fabricar alimento de engorde (tanda grande)</SAF_MakeFatteningKibbleBulk.label>
+  <SAF_MakeFatteningKibbleBulk.description>Fabrica 100 raciones de alimento de engorde de una sola vez combinando carne cruda y plantas.</SAF_MakeFatteningKibbleBulk.description>
+  <SAF_MakeFatteningKibbleBulk.jobString>Fabricando una tanda grande de alimento de engorde.</SAF_MakeFatteningKibbleBulk.jobString>
+  <SAF_MakeTrustingKibble.label>Fabricar alimento de confianza</SAF_MakeTrustingKibble.label>
+  <SAF_MakeTrustingKibble.description>Fabrica 20 raciones de alimento de confianza combinando carne cruda y plantas.</SAF_MakeTrustingKibble.description>
+  <SAF_MakeTrustingKibble.jobString>Fabricando alimento de confianza.</SAF_MakeTrustingKibble.jobString>
+  <SAF_MakeTrustingKibbleBulk.label>Fabricar alimento de confianza (tanda grande)</SAF_MakeTrustingKibbleBulk.label>
+  <SAF_MakeTrustingKibbleBulk.description>Fabrica 100 raciones de alimento de confianza de una sola vez combinando carne cruda y plantas.</SAF_MakeTrustingKibbleBulk.description>
+  <SAF_MakeTrustingKibbleBulk.jobString>Fabricando una tanda grande de alimento de confianza.</SAF_MakeTrustingKibbleBulk.jobString>
+  <SAF_MakeYieldKibble.label>Fabricar alimento de producción</SAF_MakeYieldKibble.label>
+  <SAF_MakeYieldKibble.description>Fabrica 20 raciones de alimento de producción combinando carne cruda y plantas.</SAF_MakeYieldKibble.description>
+  <SAF_MakeYieldKibble.jobString>Fabricando alimento de producción.</SAF_MakeYieldKibble.jobString>
+  <SAF_MakeYieldKibbleBulk.label>Fabricar alimento de producción (tanda grande)</SAF_MakeYieldKibbleBulk.label>
+  <SAF_MakeYieldKibbleBulk.description>Fabrica 100 raciones de alimento de producción de una sola vez combinando carne cruda y plantas.</SAF_MakeYieldKibbleBulk.description>
+  <SAF_MakeYieldKibbleBulk.jobString>Fabricando una tanda grande de alimento de producción.</SAF_MakeYieldKibbleBulk.jobString>
+</LanguageData>
