@@ -2,54 +2,63 @@
 <Defs>
   <RecipeDef Name="SAF_TrustingKibbleBase" Abstract="True">
     <workSkill>Cooking</workSkill>
+    <workSpeedStat>CookSpeed</workSpeedStat>
     <effectWorking>Cook</effectWorking>
     <soundWorking>Recipe_CookMeal</soundWorking>
+    <allowMixingIngredients>true</allowMixingIngredients>
+    <ingredientValueGetterClass>IngredientValueGetter_Nutrition</ingredientValueGetterClass>
     <recipeUsers>
       <li>TableButcher</li>
     </recipeUsers>
     <fixedIngredientFilter>
       <categories>
-        <li>MeatRaw</li>
-        <li>AnimalProductRaw</li>
+        <li>FoodRaw</li>
       </categories>
       <thingDefs>
         <li>Hay</li>
-        <li>RawCorn</li>
       </thingDefs>
     </fixedIngredientFilter>
+    <defaultIngredientFilter>
+      <categories>
+        <li>Foods</li>
+      </categories>
+      <disallowedCategories>
+        <li>EggsFertilized</li>
+      </disallowedCategories>
+      <disallowedThingDefs>
+        <li>InsectJelly</li>
+      </disallowedThingDefs>
+    </defaultIngredientFilter>
   </RecipeDef>
 
   <RecipeDef ParentName="SAF_TrustingKibbleBase">
     <defName>SAF_MakeTrustingKibble</defName>
     <label>make trusting kibble</label>
-    <description>Make 20 rations of trusting kibble.</description>
+    <description>Make 20 rations of trusting kibble by combining raw meat and plants.</description>
     <jobString>Making trusting kibble.</jobString>
     <workAmount>400</workAmount>
     <ingredients>
       <li>
         <filter>
-          <thingDefs>
-            <li>Hay</li>
-          </thingDefs>
-        </filter>
-        <count>10</count>
-      </li>
-      <li>
-        <filter>
+          <customSummary>protein</customSummary>
           <categories>
             <li>MeatRaw</li>
             <li>AnimalProductRaw</li>
           </categories>
         </filter>
-        <count>3</count>
+        <count>0.6</count>
       </li>
       <li>
         <filter>
+          <customSummary>greens</customSummary>
+          <categories>
+            <li>PlantFoodRaw</li>
+          </categories>
           <thingDefs>
-            <li>RawCorn</li>
+            <li>Hay</li>
           </thingDefs>
         </filter>
-        <count>3</count>
+        <count>0.6</count>
       </li>
     </ingredients>
     <products>
@@ -60,34 +69,31 @@
   <RecipeDef ParentName="SAF_TrustingKibbleBase">
     <defName>SAF_MakeTrustingKibbleBulk</defName>
     <label>make trusting kibble (bulk)</label>
-    <description>Make 100 rations of trusting kibble in one go.</description>
+    <description>Make 100 rations of trusting kibble in one go by combining raw meat and plants.</description>
     <jobString>Making a bulk batch of trusting kibble.</jobString>
     <workAmount>1600</workAmount>
     <ingredients>
       <li>
         <filter>
-          <thingDefs>
-            <li>Hay</li>
-          </thingDefs>
-        </filter>
-        <count>50</count>
-      </li>
-      <li>
-        <filter>
+          <customSummary>protein</customSummary>
           <categories>
             <li>MeatRaw</li>
             <li>AnimalProductRaw</li>
           </categories>
         </filter>
-        <count>15</count>
+        <count>3</count>
       </li>
       <li>
         <filter>
+          <customSummary>greens</customSummary>
+          <categories>
+            <li>PlantFoodRaw</li>
+          </categories>
           <thingDefs>
-            <li>RawCorn</li>
+            <li>Hay</li>
           </thingDefs>
         </filter>
-        <count>15</count>
+        <count>3</count>
       </li>
     </ingredients>
     <products>

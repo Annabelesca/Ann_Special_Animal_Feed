@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RecipeDef Name="SAF_YieldKibbleBase" Abstract="True">
+    <workSkill>Cooking</workSkill>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <allowMixingIngredients>true</allowMixingIngredients>
+    <ingredientValueGetterClass>IngredientValueGetter_Nutrition</ingredientValueGetterClass>
+    <recipeUsers>
+      <li>TableButcher</li>
+    </recipeUsers>
+    <fixedIngredientFilter>
+      <categories>
+        <li>FoodRaw</li>
+      </categories>
+      <thingDefs>
+        <li>Hay</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defaultIngredientFilter>
+      <categories>
+        <li>Foods</li>
+      </categories>
+      <disallowedCategories>
+        <li>EggsFertilized</li>
+      </disallowedCategories>
+      <disallowedThingDefs>
+        <li>InsectJelly</li>
+      </disallowedThingDefs>
+    </defaultIngredientFilter>
+  </RecipeDef>
+
+  <RecipeDef ParentName="SAF_YieldKibbleBase">
+    <defName>SAF_MakeYieldKibble</defName>
+    <label>make yield kibble</label>
+    <description>Make 20 rations of yield kibble by combining raw meat and plants.</description>
+    <jobString>Making yield kibble.</jobString>
+    <workAmount>400</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <customSummary>protein</customSummary>
+          <categories>
+            <li>MeatRaw</li>
+            <li>AnimalProductRaw</li>
+          </categories>
+        </filter>
+        <count>0.6</count>
+      </li>
+      <li>
+        <filter>
+          <customSummary>greens</customSummary>
+          <categories>
+            <li>PlantFoodRaw</li>
+          </categories>
+          <thingDefs>
+            <li>Hay</li>
+          </thingDefs>
+        </filter>
+        <count>0.6</count>
+      </li>
+    </ingredients>
+    <products>
+      <SAF_YieldKibble>20</SAF_YieldKibble>
+    </products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="SAF_YieldKibbleBase">
+    <defName>SAF_MakeYieldKibbleBulk</defName>
+    <label>make yield kibble (bulk)</label>
+    <description>Make 100 rations of yield kibble in one go by combining raw meat and plants.</description>
+    <jobString>Making a bulk batch of yield kibble.</jobString>
+    <workAmount>1600</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <customSummary>protein</customSummary>
+          <categories>
+            <li>MeatRaw</li>
+            <li>AnimalProductRaw</li>
+          </categories>
+        </filter>
+        <count>3</count>
+      </li>
+      <li>
+        <filter>
+          <customSummary>greens</customSummary>
+          <categories>
+            <li>PlantFoodRaw</li>
+          </categories>
+          <thingDefs>
+            <li>Hay</li>
+          </thingDefs>
+        </filter>
+        <count>3</count>
+      </li>
+    </ingredients>
+    <products>
+      <SAF_YieldKibble>100</SAF_YieldKibble>
+    </products>
+  </RecipeDef>
+</Defs>

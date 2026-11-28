@@ -22,7 +22,7 @@
       <preferability>RawBad</preferability>
       <tasteThought>AteKibble</tasteThought>
       <optimalityOffsetHumanlikes>-30</optimalityOffsetHumanlikes>
-      <optimalityOffsetFeedingAnimals>100</optimalityOffsetFeedingAnimals>
+      <optimalityOffsetFeedingAnimals>200</optimalityOffsetFeedingAnimals>
       <ingestEffect>EatVegetarian</ingestEffect>
       <ingestSound>RawVegetable_Eat</ingestSound>
       <outcomeDoers>

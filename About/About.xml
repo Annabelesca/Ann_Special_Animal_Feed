@@ -5,6 +5,7 @@
   <author>Annabelesca</author>
   <supportedVersions>
     <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
-  <description>Adds special feeds for animals. Includes fattening and trusting kibble, crafted at the butcher table.</description>
+  <description>Adds special feeds for animals. Includes fattening, trusting and yield kibble, crafted at the butcher table from raw meat and plants.</description>
 </ModMetaData>
