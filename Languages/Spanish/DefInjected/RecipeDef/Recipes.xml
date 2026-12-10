@@ -18,4 +18,16 @@
   <SAF_MakeYieldKibbleBulk.label>Fabricar pienso de producción (tanda grande)</SAF_MakeYieldKibbleBulk.label>
   <SAF_MakeYieldKibbleBulk.description>Fabrica 100 raciones de pienso de producción de una vez combinando carne cruda y plantas.</SAF_MakeYieldKibbleBulk.description>
   <SAF_MakeYieldKibbleBulk.jobString>Fabricando una tanda grande de pienso de producción.</SAF_MakeYieldKibbleBulk.jobString>
+  <SAF_MakeScrapKibble.label>Fabricar pienso de restos</SAF_MakeScrapKibble.label>
+  <SAF_MakeScrapKibble.description>Fabrica 20 raciones de pienso de restos sobre todo con restos de carne y un poco de plantas.</SAF_MakeScrapKibble.description>
+  <SAF_MakeScrapKibble.jobString>Fabricando pienso de restos.</SAF_MakeScrapKibble.jobString>
+  <SAF_MakeScrapKibbleBulk.label>Fabricar pienso de restos (tanda grande)</SAF_MakeScrapKibbleBulk.label>
+  <SAF_MakeScrapKibbleBulk.description>Fabrica 100 raciones de pienso de restos de una vez sobre todo con restos de carne y un poco de plantas.</SAF_MakeScrapKibbleBulk.description>
+  <SAF_MakeScrapKibbleBulk.jobString>Fabricando una tanda grande de pienso de restos.</SAF_MakeScrapKibbleBulk.jobString>
+  <SAF_MakeWarfareKibble.label>Fabricar pienso de guerra</SAF_MakeWarfareKibble.label>
+  <SAF_MakeWarfareKibble.description>Fabrica 20 raciones de pienso de guerra combinando mucha carne cruda con un poco de plantas.</SAF_MakeWarfareKibble.description>
+  <SAF_MakeWarfareKibble.jobString>Fabricando pienso de guerra.</SAF_MakeWarfareKibble.jobString>
+  <SAF_MakeWarfareKibbleBulk.label>Fabricar pienso de guerra (tanda grande)</SAF_MakeWarfareKibbleBulk.label>
+  <SAF_MakeWarfareKibbleBulk.description>Fabrica 100 raciones de pienso de guerra de una vez combinando mucha carne cruda con un poco de plantas.</SAF_MakeWarfareKibbleBulk.description>
+  <SAF_MakeWarfareKibbleBulk.jobString>Fabricando una tanda grande de pienso de guerra.</SAF_MakeWarfareKibbleBulk.jobString>
 </LanguageData>

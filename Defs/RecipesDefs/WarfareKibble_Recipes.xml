@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RecipeDef Name="SAF_WarfareKibbleBase" Abstract="True">
+    <workSkill>Cooking</workSkill>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <allowMixingIngredients>true</allowMixingIngredients>
+    <ingredientValueGetterClass>IngredientValueGetter_Nutrition</ingredientValueGetterClass>
+    <recipeUsers>
+      <li>TableButcher</li>
+    </recipeUsers>
+    <fixedIngredientFilter>
+      <categories>
+        <li>FoodRaw</li>
+      </categories>
+      <thingDefs>
+        <li>Hay</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defaultIngredientFilter>
+      <categories>
+        <li>Foods</li>
+      </categories>
+      <disallowedCategories>
+        <li>EggsFertilized</li>
+      </disallowedCategories>
+      <disallowedThingDefs>
+        <li>InsectJelly</li>
+      </disallowedThingDefs>
+    </defaultIngredientFilter>
+  </RecipeDef>
+
+  <RecipeDef ParentName="SAF_WarfareKibbleBase">
+    <defName>SAF_MakeWarfareKibble</defName>
+    <label>make warfare kibble</label>
+    <description>Make 20 rations of warfare kibble by combining plenty of raw meat with a little plants.</description>
+    <jobString>Making warfare kibble.</jobString>
+    <workAmount>500</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <customSummary>protein</customSummary>
+          <categories>
+            <li>MeatRaw</li>
+            <li>AnimalProductRaw</li>
+          </categories>
+        </filter>
+        <count>1.2</count>
+      </li>
+      <li>
+        <filter>
+          <customSummary>greens</customSummary>
+          <categories>
+            <li>PlantFoodRaw</li>
+          </categories>
+          <thingDefs>
+            <li>Hay</li>
+          </thingDefs>
+        </filter>
+        <count>0.3</count>
+      </li>
+    </ingredients>
+    <products>
+      <SAF_WarfareKibble>20</SAF_WarfareKibble>
+    </products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="SAF_WarfareKibbleBase">
+    <defName>SAF_MakeWarfareKibbleBulk</defName>
+    <label>make warfare kibble (bulk)</label>
+    <description>Make 100 rations of warfare kibble in one go by combining plenty of raw meat with a little plants.</description>
+    <jobString>Making a bulk batch of warfare kibble.</jobString>
+    <workAmount>2000</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <customSummary>protein</customSummary>
+          <categories>
+            <li>MeatRaw</li>
+            <li>AnimalProductRaw</li>
+          </categories>
+        </filter>
+        <count>6</count>
+      </li>
+      <li>
+        <filter>
+          <customSummary>greens</customSummary>
+          <categories>
+            <li>PlantFoodRaw</li>
+          </categories>
+          <thingDefs>
+            <li>Hay</li>
+          </thingDefs>
+        </filter>
+        <count>1.5</count>
+      </li>
+    </ingredients>
+    <products>
+      <SAF_WarfareKibble>100</SAF_WarfareKibble>
+    </products>
+  </RecipeDef>
+</Defs>

@@ -7,6 +7,8 @@ A RimWorld mod (1.6 and 1.7) that adds special kibbles for animals, crafted at t
 | **Fattening Kibble** | More meat when butchered (x1.25), slower movement (x0.9). Also affects humans. |
 | **Trusting Kibble** | Halves the animal's wildness, which raises the taming chance and also the training chance. |
 | **Yield Kibble** | Milk, wool and eggs are produced faster (x2 by default). Needs the compiled C# assembly. |
+| **Scrap Kibble** | No effect. Cheap kibble made mostly from leftover meat (human and insect meat by default) with a pinch of plants: more rations per craft, but each ration is less nutritious (0.04 vs 0.05). |
+| **Warfare Kibble** | Melee damage x1.25, but wildness x1.25 too (harder to tame and train). More expensive than the others. Also affects humans. |
 
 Recipes come in two sizes: normal (20 rations) and bulk (100 rations).
 
